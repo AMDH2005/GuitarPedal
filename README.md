@@ -26,7 +26,7 @@ Planned:
 
 ```
 git clone --recurse-submodules <repo-url>
-cd PedalAmp
+cd GuitarPedal
 cmake -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 open $(find build -name "PedalAmp.app" | head -n 1)
